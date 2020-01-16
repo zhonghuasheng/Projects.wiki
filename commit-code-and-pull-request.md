@@ -12,13 +12,13 @@ git clone 仓库地址
 
 进入远程仓库，选择分支develop，然后在输入框输入ms-119，回车即可
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\24eae9611cce40d6b1bcf86fffc71871\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/2.png)
 
 # 3、本地仓库和远程仓库保持同步
 
 git pull --all
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\9eb979b755124d898b23a51ba104b3ff\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/3.png)
 
 # 4、向本地仓库分支提交代码
 
@@ -38,7 +38,7 @@ git add src //仅提交src文件夹以及其目录下的所有文件
 
 例如：git commit -m "fix(register): 修复用户注册时不选择出生日期字段报错500 #119"
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\109d2d0547b04c0c8062a80e18107368\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/4.png)
 
 # 5、修改最近一次提交的注释
 
@@ -54,7 +54,7 @@ git add src //仅提交src文件夹以及其目录下的所有文件
 
 git commit --amend，回车，英文状态下按下字母i，进入编辑状态，改好后同时按住Esc和:(英文冒号)，输入wq!，回车，保存并退出
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\972df4bf7e6441be92f78450ea05ae49\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/5.png)
 
 # 6、把develop分支的最新代码拉到本地
 
@@ -74,27 +74,27 @@ rebase之后看下状态：git status
 
 没有冲突，可以向远程仓库推送代码：git push origin ms-119
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\d05afc52ced042498fe24a3a7197d89c\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/8-1.png)
 
 这时打开GitHub就可以看到推送提示了
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\8347294ea0ad4c8393d8c039bd235af9\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/8-2.png)
 
 # 9、拉取请求，将代码提交到develop分支上
 
 在GitHub页面，点击New pull request
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\2b6ee35ee8cc4476b94fa9a3db1e3d07\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/9-1.png)
 
 描述相关信息，注释内容会自动填充到标题框，注意选择代码评审人，分配人，标签和项目。注意提交分支，是从自己创建的分支ms-119向develop分支提交，点击Create pull request
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\14a07a93d0df485fa65a366e66ce3aeb\微信图片_20200114163140.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/9-2.png)
 
 # 10、再次提交
 
 我在修改了提交代码中存在的问题之后，又按照上述步骤提交了一遍
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\0129cf157629451092d2ae4dcb92da70\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/10.png)
 
 # 11、分支ms-119的去向
 
@@ -106,18 +106,18 @@ rebase之后看下状态：git status
 
 白色字体部分是本地仓库所有分支
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\925aa2f890d84b05b509de4fbb2fb3f7\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/11-1.png)
 
 删除远程分支：git push origin --delete 分支名
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\92bffcdc078f439381f54e615438f59f\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/11-2.png)
 
 删除本地分支：git branch -d 分支名
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\60ba9dc7d2b24b64997da444b64ebcec\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/12-3.png)
 
 查看本地所有分支列表：git branch
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\d17dde1a7caa49309c0796237738edd5\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/12-4.png)
 
-![img](E:\Youdao\weixinobU7VjtcdN3hLiimqs1H0J0Ezz7Q\fe895627984f4d86a4462db22c80bc88\clipboard.png)
+![](https://github.com/zhonghuasheng/musicstore-jsp/blob/develop/document/wiki/commit%20code%20and%20pull%20request/12-5.png)
